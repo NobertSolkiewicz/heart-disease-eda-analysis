@@ -79,16 +79,16 @@ This indicates that **type of symptoms is more informative than traditional metr
 
 ## Example Visualization
 
-### Target vs Choresterol
-![Target vs Choresterol](images/target_by_cholesterol.png)
+### Target vs Cholesterol
+![Target vs Cholesterol](images/target_by_cholesterol.png)
 
 ### Target vs Max Heart Rate
-![Target vs Max Heart Rate](images/target_by_max_heart_ratepng.png)
+![Target vs Max Heart Rate](images/target_by_max_heart_rate.png)
 
 ### Target vs Oldpeak
 ![Target vs Oldpeak](images/target_by_oldpeak.png)
 
-### Target vs Resting blood pressure blood pressureterol
+### Target vs Resting Blood Pressure
 ![Target vs Resting blood pressure](images/target_by_resting_blood_pressure.png)
 
 ---
